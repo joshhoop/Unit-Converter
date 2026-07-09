@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Converter</title>
+    <link rel="stylesheet" href="style.css"></style>
+</head>
+<body>
+    <div class="hero">
+        <div class="section__container">
+            <h1>Unit Converter</h1>
+            <!-- <p>Enter a Number to Convert</p> -->
+            <input type="text" name="input" id="input" placeholder="0"/>
+            <a class="btn" id="convert-btn">Convert</a>
+        </div>
+    </div>
+    <div class="results__section">
+        <div class="results__section-cards">
+            <div class="card">
+                <h2 class="featured__headline">Length (Meter/Feet)</h2>
+                <p id="length-txt" class="length-txt"></p>
+            </div>
+            <div class="card">
+                <h2 class="featured__headline">Volume (Liters/Gallons)</h2>
+                <p id="volume-txt" class="length-txt"></p>
+            </div>
+            <div class="card">
+                <h2 class="featured__headline">Mass (Kilograms/Pounds)</h2>
+                <p id="mass-txt" class="length-txt"></p>
+            </div>
+        </div>
+    </div>
+   <script src="/app.js"></script>
+</body>
+</html>
